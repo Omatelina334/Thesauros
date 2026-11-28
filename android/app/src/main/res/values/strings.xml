@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label">Thesauros · Catat Cepat</string>
+    <string name="widget_description">Catat pengeluaran per pos langsung dari layar utama dalam hitungan detik.</string>
+</resources>

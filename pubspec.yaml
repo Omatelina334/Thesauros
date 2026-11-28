@@ -1,0 +1,70 @@
+name: thesauros
+description: "Thesauros — Minimalist personal finance tracker with percentage capital allocation."
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  sqflite: ^2.4.2+1
+  sqflite_common_ffi: ^2.4.0+3
+  path: ^1.9.1
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo/thesauros_logo.png
+    - assets/logo/thesauros_emblem.png
+    - assets/mascot/mascot_guard.png
+    - assets/mascot/mascot_peek.png
+    - assets/mascot/mascot_peek_open.png
+    - assets/mascot/mascot_peek_half.png
+    - assets/mascot/mascot_peek_closed.png
+    - assets/mascot/mascot_peek_talk.png
+    - assets/mascot/mascot_peek_annoyed.png
+    - assets/mascot/mascot_peek_angry.png
+    - assets/mascot/mascot_peek_happy.png
+    - assets/mascot/mascot_fly.png
+    - assets/mascot/mascot_empty.png
+    - assets/mascot/thesy_map.png
+    - assets/mascot/thesy_nest.png
+    - assets/mascot/thesy_fly_coin.png
+    - assets/mascot/thesy_happy.png
+    - assets/mascot/thesy_empty_chest.png
+    - assets/icons/icon_coin.png
+    - assets/icons/icon_settings.png
+    - assets/icons/icon_backup.png
+    - assets/icons/icon_autocatat.png
+    - assets/icons/icon_fee.png
+    - assets/icons/icon_guide.png
+    - assets/icons/icon_privacy.png
+    - assets/fonts/OFL_BricolageGrotesque.txt
+    - assets/fonts/OFL_PlusJakartaSans.txt
+  fonts:
+    - family: Bricolage
+      fonts:
+        - asset: assets/fonts/BricolageGrotesque-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/BricolageGrotesque-ExtraBold.ttf
+          weight: 800
+    - family: Jakarta
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700

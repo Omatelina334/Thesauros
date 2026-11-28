@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#96A262</color>
+    <color name="thesauros_cream">#FBF8F1</color>
+    <color name="thesauros_card">#F6F1E7</color>
+    <color name="thesauros_oatmeal">#EDE6D8</color>
+    <color name="thesauros_border">#E4DCCB</color>
+    <color name="thesauros_ink">#1C1D1A</color>
+    <color name="thesauros_text_secondary">#56554E</color>
+    <color name="thesauros_olive">#8FA85E</color>
+    <color name="thesauros_olive_dark">#425423</color>
+    <color name="thesauros_olive_tint">#EDF2E1</color>
+    <color name="thesauros_olive_border">#D1DDB4</color>
+    <color name="thesauros_expense">#A84A3B</color>
+</resources>
